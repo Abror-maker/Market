@@ -1,0 +1,68 @@
+.main{
+    width: 100%;
+    padding: 15px;
+    background: grey;
+    margin-top: 25px;
+    border-radius: 15px;
+}
+.card{
+    width: 300px;
+    
+}
+.cardi{
+    width: 300px;
+    padding: 15px;
+    border-radius: 15px;
+    background-color: white;
+    transition: 0.5s all;
+    text-align: center;
+    line-height: 45px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.cardi:hover{
+    transform: scale(1.1);
+}
+.cardi:active{
+box-shadow: 0 0 55px lightblue;
+
+}
+.iphone{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 25px;
+
+}
+.title{
+    font-size: 45px;
+    text-align: center;
+    margin: 35px 0 ;
+    color: white;
+    text-shadow: 0 0 15px lightblue;
+}
+.cardss{
+       width: 300px;
+    padding: 15px;
+    border-radius: 15px;
+    background-color: rgb(209, 139, 139);
+    transition: 0.5s all;
+    text-align: center;
+    line-height: 45px;
+    color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.cardss:hover{
+    transform: scale(1.1);
+}
+.cardss:active{
+box-shadow: 0 0 55px rgb(255, 129, 154);
+
+}
+.samsung{
+   
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 25px;
+
+}

@@ -1,0 +1,23 @@
+.card{
+    width: 300px;
+    padding:15px;
+    background-color: goldenrod;
+    border-radius: 15px;
+    text-align: center;
+    line-height: 40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    transition: 0.5s all;
+}
+.card:hover{
+    transform: scale(1.1);
+}
+.card:active{
+box-shadow: 0 0 75px blue;
+
+}
+.store{
+    margin-top: 50px;
+    gap: 25px;
+    display: flex;
+    justify-content: space-evenly;
+}

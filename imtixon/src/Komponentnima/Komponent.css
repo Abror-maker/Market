@@ -1,0 +1,13 @@
+.p{
+    font-size: 25px;
+    font-family: cursive;
+    color: blue;
+    background-color: red;
+    text-transform: capitalize;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 25px auto;
+    width: 100%;
+    text-align: center;
+
+}

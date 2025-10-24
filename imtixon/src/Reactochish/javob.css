@@ -1,0 +1,9 @@
+.javob{
+padding: 15px ;
+font-size: 25px;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+text-transform: capitalize;
+color: red;
+background-color: green;
+border-radius:25px ;
+}

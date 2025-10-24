@@ -1,0 +1,14 @@
+.salom{
+    font-size: 35px;
+    color: rgb(50, 2, 58);
+    text-shadow: 0 0 15px violet;
+    transition: 0.5s all;
+}
+.salom:hover{
+transform: translateX(45px);
+color: red;
+}
+.salom:active{
+
+color: green;
+}
